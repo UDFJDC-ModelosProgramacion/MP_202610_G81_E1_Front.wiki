@@ -20,3 +20,18 @@
 
 ---
 
+## Reglas de funcionamiento del equipo
+
+1. Todos los integrantes del equipo deben participar en las actividades y entregables asignados.
+
+2. Cada integrante es responsable de cumplir con las tareas que le sean asignadas cumpliendo SIEMPRE el plazo acordado.
+
+3. El equipo mantendra una comunicacion respetuosa y clara para coordinar el trabajo y resolver dudas.
+
+4. La comunicacion debe ser respetuosa, si por alguna razon no puede trabajar en su asignacion comunicarse en el grupo establecido.
+
+5. El trabajo entregado debe cumplir con los criterios de calidad definidos por el equipo.
+
+6. Cualquier inconveniente que afecte el desarrollo del proyecto debe comunicarse oportunamente al equipo o al lider.
+
+
