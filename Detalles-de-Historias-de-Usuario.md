@@ -60,11 +60,6 @@
 | **Resumen** | Como usuario quiero suscribirme a las actualizaciones de un refugio para recibir avisos sobre nuevas mascotas. |
 | **Criterios de aceptación** | 1. La página del refugio debe tener un botón de "Seguir" que ejecute el método `attach(observer)`. <br> 2. El usuario suscrito debe recibir una notificación automática cada vez que el refugio añada una nueva mascota disponible. <br> 3. Debe existir una opción de "Dejar de seguir" que ejecute el método `detach(observer)` para dejar de recibir alertas. |
 
-### Índice de Documentación
-* [Detalle de Historias de Usuario - Integrante B](#detalle-de-historias-de-usuario---integrante-b)
-* [Detalle de Historias de Usuario - Integrante C](#detalle-de-historias-de-usuario---integrante-c)
-* [Detalle de Historias de Usuario - Integrante D](#detalle-de-historias-de-usuario---integrante-d)
-
 ---
 
 <a name="detalle-de-historias-de-usuario---integrante-b"></a>
