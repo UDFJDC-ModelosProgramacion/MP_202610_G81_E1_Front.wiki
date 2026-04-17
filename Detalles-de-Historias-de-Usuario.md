@@ -1,6 +1,8 @@
 ### Índice de Documentación
 * [Detalle de Historias de Usuario - Yeremy Vega](#detalle-de-historias-de-usuario---yeremy-vega)
-
+* [Detalle de Historias de Usuario - Integrante A](#detalle-de-historias-de-usuario---integrante-a)
+* [Detalle de Historias de Usuario - Integrante B](#detalle-de-historias-de-usuario---integrante-b)
+* [Detalle de Historias de Usuario - Integrante C](#detalle-de-historias-de-usuario---integrante-c)
 ---
 
 <a name="detalle-de-historias-de-usuario---yeremy-vega"></a>
