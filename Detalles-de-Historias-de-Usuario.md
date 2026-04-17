@@ -1,11 +1,5 @@
 ### Índice de Documentación
 * [Detalle de Historias de Usuario - Yeremy Vega](#detalle-de-historias-de-usuario---yeremy-vega)
-    * [HU01 - Visualizar catálogo de mascotas](#hu01)
-    * [HU02 - Gestionar perfil y notificaciones](#hu02)
-    * [HU03 - Registro de refugios](#hu03)
-    * [HU04 - Consulta de veterinarios](#hu04)
-    * [HU05 - Seguimiento de adopción](#hu05)
-    * [HU06 - Suscripción a notificaciones](#hu06)
 
 ---
 
