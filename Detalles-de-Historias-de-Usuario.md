@@ -59,3 +59,89 @@
 | **Nombre** | **Suscripción a notificaciones** |
 | **Resumen** | Como usuario quiero suscribirme a las actualizaciones de un refugio para recibir avisos sobre nuevas mascotas. |
 | **Criterios de aceptación** | 1. La página del refugio debe tener un botón de "Seguir" que ejecute el método `attach(observer)`. <br> 2. El usuario suscrito debe recibir una notificación automática cada vez que el refugio añada una nueva mascota disponible. <br> 3. Debe existir una opción de "Dejar de seguir" que ejecute el método `detach(observer)` para dejar de recibir alertas. |
+
+### Índice de Documentación
+* [Detalle de Historias de Usuario - Integrante B](#detalle-de-historias-de-usuario---integrante-b)
+* [Detalle de Historias de Usuario - Integrante C](#detalle-de-historias-de-usuario---integrante-c)
+* [Detalle de Historias de Usuario - Integrante D](#detalle-de-historias-de-usuario---integrante-d)
+
+---
+
+<a name="detalle-de-historias-de-usuario---integrante-b"></a>
+### Detalle de Historias de Usuario - Integrante B
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **HU07** | **<<NOMBRE_HU>>** |
+| **Resumen** | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. |
+| **Criterios de aceptación** | - <<CRITERIO_1>> <br> - <<CRITERIO_2>> <br> - <<CRITERIO_3>> |
+
+---
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **HU08** | **<<NOMBRE_HU>>** |
+| **Resumen** | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. |
+| **Criterios de aceptación** | - <<CRITERIO_1>> <br> - <<CRITERIO_2>> <br> - <<CRITERIO_3>> |
+
+---
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **HU09** | **<<NOMBRE_HU>>** |
+| **Resumen** | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. |
+| **Criterios de aceptación** | - <<CRITERIO_1>> <br> - <<CRITERIO_2>> <br> - <<CRITERIO_3>> |
+
+---
+
+<a name="detalle-de-historias-de-usuario---integrante-c"></a>
+### Detalle de Historias de Usuario - Integrante C
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **HU10** | **<<NOMBRE_HU>>** |
+| **Resumen** | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. |
+| **Criterios de aceptación** | x <<CRITERIO_A>> <br> x <<CRITERIO_B>> <br> x <<CRITERIO_C>> |
+
+---
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **HU11** | **<<NOMBRE_HU>>** |
+| **Resumen** | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. |
+| **Criterios de aceptación** | x <<CRITERIO_A>> <br> x <<CRITERIO_B>> <br> x <<CRITERIO_C>> |
+
+---
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **HU12** | **<<NOMBRE_HU>>** |
+| **Resumen** | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. |
+| **Criterios de aceptación** | x <<CRITERIO_A>> <br> x <<CRITERIO_B>> <br> x <<CRITERIO_C>> |
+
+---
+
+<a name="detalle-de-historias-de-usuario---integrante-d"></a>
+### Detalle de Historias de Usuario - Integrante D
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **HU13** | **<<NOMBRE_HU>>** |
+| **Resumen** | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. |
+| **Criterios de aceptación** | * <<REQUISITO>> <br> * <<REQUISITO>> <br> * <<REQUISITO>> |
+
+---
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **HU14** | **<<NOMBRE_HU>>** |
+| **Resumen** | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. |
+| **Criterios de aceptación** | * <<REQUISITO>> <br> * <<REQUISITO>> <br> * <<REQUISITO>> |
+
+---
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **HU15** | **<<NOMBRE_HU>>** |
+| **Resumen** | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. |
+| **Criterios de aceptación** | * <<REQUISITO>> <br> * <<REQUISITO>> <br> * <<REQUISITO>> |
