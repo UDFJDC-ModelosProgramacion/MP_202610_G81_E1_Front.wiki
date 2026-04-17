@@ -1,47 +1,65 @@
+### Índice de Documentación
+* [Detalle de Historias de Usuario - Yeremy Vega](#detalle-de-historias-de-usuario---yeremy-vega)
+    * [HU01 - Visualizar catálogo de mascotas](#hu01)
+    * [HU02 - Gestionar perfil y notificaciones](#hu02)
+    * [HU03 - Registro de refugios](#hu03)
+    * [HU04 - Consulta de veterinarios](#hu04)
+    * [HU05 - Seguimiento de adopción](#hu05)
+    * [HU06 - Suscripción a notificaciones](#hu06)
+
+---
+
+<a name="detalle-de-historias-de-usuario---yeremy-vega"></a>
 ### Detalle de Historias de Usuario - Yeremy Vega
 
+<a name="hu01"></a>
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU01** | **Visualizar catálogo de mascotas** |
+| **Nombre** | **Visualizar catálogo de mascotas** |
 | **Resumen** | Como adoptante quiero ver un listado de mascotas con estado AVAILABLE para elegir una para adoptar. |
 | **Criterios de aceptación** | 1. El sistema debe listar únicamente las mascotas cuyo `PetStatus` sea `AVAILABLE`. <br> 2. Cada tarjeta de mascota debe incluir nombre, especie, edad y el nombre del refugio (`Shelter`) que la custodia. <br> 3. Se debe incluir un buscador o filtro por especie para facilitar la navegación. |
 
 ---
 
+<a name="hu02"></a>
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU02** | **Gestionar perfil y notificaciones** |
+| **Nombre** | **Gestionar perfil y notificaciones** |
 | **Resumen** | Como usuario quiero ver mis notificaciones y marcar como leídas para estar al tanto de mis solicitudes. |
 | **Criterios de aceptación** | 1. El usuario debe acceder a un panel con todas sus notificaciones generadas por el sistema. <br> 2. Al seleccionar una notificación, se debe ejecutar la lógica que cambia el atributo `isRead` a `true` en el backend. <br> 3. El sistema debe permitir el filtrado entre notificaciones leídas y no leídas. |
 
 ---
 
+<a name="hu03"></a>
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU03** | **Registro de refugios (Shelters)** |
+| **Nombre** | **Registro de refugios (Shelters)** |
 | **Resumen** | Como administrador quiero registrar nuevos refugios para ampliar la red de ayuda y rescate de animales. |
 | **Criterios de aceptación** | 1. El formulario de registro debe validar que campos como el NIT, nombre y dirección no sean nulos. <br> 2. El sistema debe confirmar la persistencia exitosa del `ShelterEntity` en la base de datos. <br> 3. Se debe impedir el registro de un refugio con un identificador legal (NIT) ya existente. |
 
 ---
 
+<a name="hu04"></a>
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU04** | **Consulta de veterinarios** |
+| **Nombre** | **Consulta de veterinarios** |
 | **Resumen** | Como adoptante quiero buscar veterinarios disponibles para asegurar el bienestar de mi mascota adoptada. |
 | **Criterios de aceptación** | 1. La interfaz debe permitir la búsqueda de veterinarios por especialidad médica. <br> 2. Los resultados deben mostrar la información de contacto y si el veterinario está vinculado a algún refugio específico. <br> 3. El sistema debe mostrar un mapa o listado con la ubicación física de las clínicas veterinarias. |
 
 ---
 
+<a name="hu05"></a>
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU05** | **Seguimiento de adopción** |
+| **Nombre** | **Seguimiento de adopción** |
 | **Resumen** | Como adoptante quiero ver el estado de mis solicitudes (PENDING, APPROVED, REJECTED) para conocer el avance del proceso. |
 | **Criterios de aceptación** | 1. El usuario debe visualizar el estado actual de cada `AdoptionRequestEntity` que haya realizado. <br> 2. Si la solicitud es rechazada (`REJECTED`), el sistema debe permitir visualizar el motivo si este fue registrado. <br> 3. Las solicitudes en estado `APPROVED` deben resaltar los pasos siguientes para concretar la adopción. |
 
 ---
 
+<a name="hu06"></a>
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU06** | **Suscripción a notificaciones** |
+| **Nombre** | **Suscripción a notificaciones** |
 | **Resumen** | Como usuario quiero suscribirme a las actualizaciones de un refugio para recibir avisos sobre nuevas mascotas. |
 | **Criterios de aceptación** | 1. La página del refugio debe tener un botón de "Seguir" que ejecute el método `attach(observer)`. <br> 2. El usuario suscrito debe recibir una notificación automática cada vez que el refugio añada una nueva mascota disponible. <br> 3. Debe existir una opción de "Dejar de seguir" que ejecute el método `detach(observer)` para dejar de recibir alertas. |
