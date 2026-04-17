@@ -9,5 +9,6 @@
 ### Documentacion
 - [Lanzamiento](Lanzamiento)
 - [Historias de Usuario](Historias-de-usuario)
+- [Detalles de Historias de Usuario](Detalles-de-Historias-de-Usuario)
 
 
