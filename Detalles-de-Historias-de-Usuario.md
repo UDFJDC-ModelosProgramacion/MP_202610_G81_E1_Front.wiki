@@ -36,6 +36,8 @@
 | **Nombre** | **Registro de refugios (Shelters)** |
 | **Resumen** | Como administrador quiero registrar nuevos refugios para ampliar la red de ayuda y rescate de animales. |
 | **Criterios de aceptación** | 1. El formulario de registro debe validar que campos como el NIT, nombre y dirección no sean nulos. <br> 2. El sistema debe confirmar la persistencia exitosa del `ShelterEntity` en la base de datos. <br> 3. Se debe impedir el registro de un refugio con un identificador legal (NIT) ya existente. |
+### Mockup
+<img src="https://github.com/user-attachments/assets/d4e234e4-aa18-4763-aea6-25de4b2667c4"> 
 
 ---
 
