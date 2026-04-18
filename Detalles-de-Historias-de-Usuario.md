@@ -40,7 +40,7 @@
 | :--- | :--- |
 | **Nombre** | **Consulta de veterinarios** |
 | **Resumen** | Como adoptante quiero buscar veterinarios disponibles para asegurar el bienestar de mi mascota adoptada. |
-| **Criterios de aceptación** | 1. La interfaz debe permitir la búsqueda de veterinarios por especialidad médica. <br> 2. Los resultados deben mostrar la información de contacto y si el veterinario está vinculado a algún refugio específico. <br> 3. El sistema debe mostrar un mapa o listado con la ubicación física de las clínicas veterinarias. |
+| **Criterios de aceptación** | 1. La interfaz debe permitir la búsqueda de veterinarios por especialidad médica. <br> 2. Los resultados deben mostrar la información de contacto y si el veterinario está vinculado a algún refugio específico. |
 
 ---
 
