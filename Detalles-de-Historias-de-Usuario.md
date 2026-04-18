@@ -48,6 +48,9 @@
 | **Resumen** | Como adoptante quiero buscar veterinarios disponibles para asegurar el bienestar de mi mascota adoptada. |
 | **Criterios de aceptación** | 1. La interfaz debe permitir la búsqueda de veterinarios por especialidad médica. <br> 2. Los resultados deben mostrar la información de contacto y si el veterinario está vinculado a algún refugio específico. |
 
+### Mockup
+<img src="https://github.com/user-attachments/assets/3bd3031d-f5bb-416e-910e-165377ac1bcd"> 
+
 ---
 
 <a name="hu05"></a>
