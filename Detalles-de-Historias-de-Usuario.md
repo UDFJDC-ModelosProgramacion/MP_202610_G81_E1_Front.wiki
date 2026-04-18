@@ -13,10 +13,9 @@
 | :--- | :--- |
 | **Nombre** | **Visualizar catálogo de mascotas** |
 | **Resumen** | Como adoptante quiero ver un listado de mascotas con estado AVAILABLE para elegir una para adoptar. |
-| **Criterios de aceptación** | 1. El sistema debe listar únicamente las mascotas cuyo `PetStatus` sea `AVAILABLE`. <br> 2. Cada tarjeta de mascota debe incluir nombre, especie, edad y el nombre del refugio (`Shelter`) que la custodia.
-3. Se debe incluir un buscador o filtro por especie para facilitar la navegación. |
+| **Criterios de aceptación** | 1. El sistema debe listar únicamente las mascotas cuyo `PetStatus` sea `AVAILABLE`. <br> 2. Cada tarjeta de mascota debe incluir nombre, especie, edad y el nombre del refugio (`Shelter`) que la custodia. <br> 3. Se debe incluir un buscador o filtro por especie para facilitar la navegación. |
 ### Mockup
-<img src="https://github.com/user-attachments/assets/6eb642e3-bf3f-4495-a22a-934bac840d7f" width="800">
+<img src="https://github.com/user-attachments/assets/6eb642e3-bf3f-4495-a22a-934bac840d7f" width="800"> 
 ---
 
 <a name="hu02"></a>
@@ -25,6 +24,8 @@
 | **Nombre** | **Gestionar perfil y notificaciones** |
 | **Resumen** | Como usuario quiero ver mis notificaciones y marcar como leídas para estar al tanto de mis solicitudes. |
 | **Criterios de aceptación** | 1. El usuario debe acceder a un panel con todas sus notificaciones generadas por el sistema. <br> 2. Al seleccionar una notificación, se debe ejecutar la lógica que cambia el atributo `isRead` a `true` en el backend. <br> 3. El sistema debe permitir el filtrado entre notificaciones leídas y no leídas. |
+### Mockup
+<img width="1401" height="1010" alt="image" src="https://github.com/user-attachments/assets/06814c1b-c3ea-45a3-959f-8a5bc77d3727" />
 
 ---
 
