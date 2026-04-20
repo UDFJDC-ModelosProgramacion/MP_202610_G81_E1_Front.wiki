@@ -60,6 +60,9 @@
 | **Resumen** | Como adoptante quiero ver el estado de mis solicitudes (PENDING, APPROVED, REJECTED) para conocer el avance del proceso. |
 | **Criterios de aceptación** | 1. El usuario debe visualizar el estado actual de cada `AdoptionRequestEntity` que haya realizado. <br> 2. Si la solicitud es rechazada (`REJECTED`), el sistema debe permitir visualizar el motivo si este fue registrado. <br> 3. Las solicitudes en estado `APPROVED` deben resaltar los pasos siguientes para concretar la adopción. |
 
+### Mockup
+<img src="https://github.com/user-attachments/assets/80c9f177-e096-4705-aac3-d165784f9ba4"> 
+
 ---
 
 <a name="hu06"></a>
