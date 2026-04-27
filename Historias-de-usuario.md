@@ -8,12 +8,16 @@
 | **HU04** | Consulta de veterinarios | Como adoptante quiero buscar veterinarios disponibles para asegurar el bienestar de mi mascota adoptada. | Yeremy Vega | Stefany Daniela Morales Marquez |
 | **HU05** | Seguimiento de adopción | Como adoptante quiero ver el estado de mis solicitudes (PENDING, APPROVED, REJECTED) para conocer el avance del proceso. | Yeremy Vega | Stefany Daniela Morales Marquez |
 | **HU06** | Suscripción a notificaciones | Como usuario quiero suscribirme a las actualizaciones de un refugio para recibir avisos sobre nuevas mascotas. | Yeremy Vega | Stefany Daniela Morales Marquez |
-| **HU07** | <<NOMBRE_HU_B1>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante B | Otro integrante |
-| **HU08** | <<NOMBRE_HU_B2>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante B | Otro integrante |
-| **HU09** | <<NOMBRE_HU_B3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante B | Otro integrante |
-| **HU10** | <<NOMBRE_HU_C1>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante C | Otro integrante |
-| **HU11** | <<NOMBRE_HU_C2>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante C | Otro integrante |
-| **HU12** | <<NOMBRE_HU_C3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante C | Otro integrante |
-| **HU13** | <<NOMBRE_HU_D1>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante D | Otro integrante |
-| **HU14** | <<NOMBRE_HU_D2>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante D | Otro integrante |
+| **HU07** | <<NOMBRE_HU_B1>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Stefany Daniela Morales Marquez | Otro integrante |
+| **HU08** | <<NOMBRE_HU_B2>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Stefany Daniela Morales Marquez | Otro integrante |
+| **HU09** | <<NOMBRE_HU_B3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Stefany Daniela Morales Marquez | Otro integrante |
+| **HU10** | <<NOMBRE_HU_C1>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Stefany Daniela Morales Marquez | Otro integrante |
+| **HU11** | <<NOMBRE_HU_C2>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Stefany Daniela Morales Marquez | Otro integrante |
+| **HU12** | <<NOMBRE_HU_C3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Stefany Daniela Morales Marquez | Otro integrante |
+| **HU13** | <<NOMBRE_HU_D1>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Stefany Daniela Morales Marquez | Otro integrante |
+| **HU14** | <<NOMBRE_HU_D2>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Stefany Daniela Morales Marquez | Otro integrante |
+| **HU15** | <<NOMBRE_HU_D3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante D | Otro integrante |
+| **HU15** | <<NOMBRE_HU_D3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante D | Otro integrante |
+| **HU15** | <<NOMBRE_HU_D3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante D | Otro integrante |
+| **HU15** | <<NOMBRE_HU_D3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante D | Otro integrante |
 | **HU15** | <<NOMBRE_HU_D3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante D | Otro integrante |
