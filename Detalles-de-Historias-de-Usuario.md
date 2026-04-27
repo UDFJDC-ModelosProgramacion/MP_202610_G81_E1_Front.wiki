@@ -80,9 +80,9 @@
 
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU07** | **<<NOMBRE_HU>>** |
-| **Resumen** | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. |
-| **Criterios de aceptación** | - <<CRITERIO_1>> <br> - <<CRITERIO_2>> <br> - <<CRITERIO_3>> |
+| **HU07** | **Gestionar Catálogo de Vacunas** |
+| **Resumen** | Como Administrador, quiero registrar y actualizar vacunas en el sistema, para mantener un catálogo disponible para los veterinarios. |
+| **Criterios de aceptación** | 1. El sistema debe permitir ingresar nombre y descripción de la vacuna. <br> 2. No se deben permitir nombres de vacunas duplicados. <br> 3. El sistema debe permitir la edición de una vacuna existente. <br> 4. El nombre de la vacuna es obligatorio. |
 
 ---
 
