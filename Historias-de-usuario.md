@@ -8,16 +8,16 @@
 | **HU04** | Consulta de veterinarios | Como adoptante quiero buscar veterinarios disponibles para asegurar el bienestar de mi mascota adoptada. | Yeremy Vega | Stefany Daniela Morales Marquez |
 | **HU05** | Seguimiento de adopción | Como adoptante quiero ver el estado de mis solicitudes (PENDING, APPROVED, REJECTED) para conocer el avance del proceso. | Yeremy Vega | Stefany Daniela Morales Marquez |
 | **HU06** | Suscripción a notificaciones | Como usuario quiero suscribirme a las actualizaciones de un refugio para recibir avisos sobre nuevas mascotas. | Yeremy Vega | Stefany Daniela Morales Marquez |
-| **HU07** | <<NOMBRE_HU_B1>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Stefany Daniela Morales Marquez | Otro integrante |
-| **HU08** | <<NOMBRE_HU_B2>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Stefany Daniela Morales Marquez | Otro integrante |
-| **HU09** | <<NOMBRE_HU_B3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Stefany Daniela Morales Marquez | Otro integrante |
-| **HU10** | <<NOMBRE_HU_C1>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Stefany Daniela Morales Marquez | Otro integrante |
-| **HU11** | <<NOMBRE_HU_C2>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Stefany Daniela Morales Marquez | Otro integrante |
-| **HU12** | <<NOMBRE_HU_C3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Stefany Daniela Morales Marquez | Otro integrante |
-| **HU13** | <<NOMBRE_HU_D1>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Stefany Daniela Morales Marquez | Otro integrante |
-| **HU14** | <<NOMBRE_HU_D2>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Stefany Daniela Morales Marquez | Otro integrante |
-| **HU15** | <<NOMBRE_HU_D3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante D | Otro integrante |
-| **HU15** | <<NOMBRE_HU_D3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante D | Otro integrante |
-| **HU15** | <<NOMBRE_HU_D3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante D | Otro integrante |
-| **HU15** | <<NOMBRE_HU_D3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante D | Otro integrante |
-| **HU15** | <<NOMBRE_HU_D3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante D | Otro integrante |
+| **HU07** | Gestionar Catálogo de Vacunas | Como Administrador, quiero registrar y actualizar vacunas en el sistema, para mantener un catálogo disponible para los veterinarios. | Stefany Daniela Morales Marquez | Yeremy Vega |
+| **HU08** | Apertura de Historia Clínica | Como Veterinario, quiero crear una historia clínica para cada mascota, para centralizar toda su información médica en un solo lugar. | Stefany Daniela Morales Marquez | Yeremy Vega |
+| **HU09** | Registro de Eventos Médicos | Como Veterinario, quiero agregar consultas y diagnósticos a la historia clínica, para llevar un seguimiento detallado de la evolución de salud de la mascota. | Stefany Daniela Morales Marquez | Yeremy Vega |
+| **HU10** | Control de Vacunación Aplicada | Como Veterinario, quiero registrar cada aplicación de vacuna realizada, para asegurar que la mascota cumpla con su esquema preventivo. | Stefany Daniela Morales Marquez | Yeremy Vega |
+| **HU11** | Consulta de Historial Médico | Como Veterinario, quiero visualizar todos los eventos y vacunas de una mascota, para tomar decisiones informadas durante una nueva consulta. | Stefany Daniela Morales Marquez | Yeremy Vega |
+| **HU12** | Modificación de Eventos Médicos | Como Veterinario, quiero editar la descripción de un evento médico previo, para corregir errores en el diagnóstico o añadir observaciones nuevas. | Stefany Daniela Morales Marquez | Yeremy Vega |
+| **HU13** | Eliminación de Registros Erróneos | Como Administrador, quiero poder eliminar registros de vacunación o eventos creados por error, para mantener la integridad de los datos. | Stefany Daniela Morales Marquez | Yeremy Vega |
+| **HU14** | Visualización Detallada de Vacunas | Como Veterinario, quiero consultar los detalles de una vacuna específica del catálogo, para conocer sus contraindicaciones o descripción antes de aplicarla. | Stefany Daniela Morales Marquez | Yeremy Vega |
+| **HU15** | Actualización de Historia Clínica | Como Veterinario, quiero actualizar la información de una historia clínica existente, para asegurar que el vínculo con la mascota y sus datos básicos sean correctos. | Stefany Daniela Morales Marquez | Yeremy Vega |
+| **HU16** | <<NOMBRE_HU_D3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante C | Otro integrante |
+| **HU17** | <<NOMBRE_HU_D3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante C | Otro integrante |
+| **HU18** | <<NOMBRE_HU_D3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante D | Otro integrante |
+| **HU19** | <<NOMBRE_HU_D3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante D | Otro integrante |
