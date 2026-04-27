@@ -90,7 +90,7 @@
 | :--- | :--- |
 | **HU08** | **Apertura de Historia Clínica** |
 | **Resumen** | Como Veterinario, quiero crear una historia clínica para cada mascota, para centralizar toda su información médica en un solo lugar. |
-| **Criterios de aceptación** | 1. Se debe validar que la mascota (Pet) exista previamente. <br> 2. El sistema debe impedir crear una segunda historia clínica para una misma mascota. <br> 3. La historia debe generarse con un ID único. <br> 4. Debe permitir la asociación inicial con la mascota. |
+| **Criterios de aceptación** | 1. Se debe validar que la mascota ('Pet') exista previamente. <br> 2. El sistema debe impedir crear una segunda historia clínica para una misma mascota. <br> 3. La historia debe generarse con un ID único. <br> 4. Debe permitir la asociación inicial con la mascota. |
 
 ---
 
@@ -106,7 +106,7 @@
 | :--- | :--- |
 | **HU10** | **Control de Vacunación Aplicada** |
 | **Resumen** | Como Veterinario, quiero registrar cada aplicación de vacuna realizada, para asegurar que la mascota cumpla con su esquema preventivo. |
-| **Criterios de aceptación** | 1. Se debe seleccionar una mascota y una vacuna del catálogo. <br> 2. Se debe registrar la fecha de aplicación. <br> 3. El sistema debe validar que ambos IDs (Mascota y Vacuna) existan. <br> 4. Al guardar, el registro debe ser inalterable para el veterinario común. |
+| **Criterios de aceptación** | 1. Se debe seleccionar una mascota y una vacuna del catálogo. <br> 2. Se debe registrar la fecha de aplicación. <br> 3. El sistema debe validar que ambos IDs ('Mascota y Vacuna') existan. <br> 4. Al guardar, el registro debe ser inalterable para el veterinario común. |
 
 ---
 
@@ -130,7 +130,7 @@
 | :--- | :--- |
 | **HU13** | **Eliminación de Registros Erróneos** |
 | **Resumen** | Como Administrador, quiero poder eliminar registros de vacunación o eventos creados por error, para mantener la integridad de los datos. |
-| **Criterios de aceptación** | 1. Solo usuarios con rol Administrador pueden realizar esta acción. <br> 2. El sistema debe pedir confirmación antes de borrar el registro. <br> 3. El borrado debe ser físico en la base de datos (o lógico según requerimiento). <br> 4. Si el registro no existe, debe lanzarse un error controlado (404 Not Found). |
+| **Criterios de aceptación** | 1. Solo usuarios con rol Administrador pueden realizar esta acción. <br> 2. El sistema debe pedir confirmación antes de borrar el registro. <br> 3. El borrado debe ser físico en la base de datos (o lógico según requerimiento). <br> 4. Si el registro no existe, debe lanzarse un error controlado ('404 Not Found'). |
 
 ---
 
