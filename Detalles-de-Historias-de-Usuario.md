@@ -1,6 +1,6 @@
 ### Índice de Documentación
 * [Detalle de Historias de Usuario - Yeremy Vega](#detalle-de-historias-de-usuario---yeremy-vega)
-* [Detalle de Historias de Usuario - Stefany Morales](#detalle-de-historias-de-usuario---Stefany Morales)
+* [Detalle de Historias de Usuario - Stefany Morales](#detalle-de-historias-de-usuario---stefany morales)
 * [Detalle de Historias de Usuario - Integrante B](#detalle-de-historias-de-usuario---integrante-b)
 * [Detalle de Historias de Usuario - Integrante C](#detalle-de-historias-de-usuario---integrante-c)
 ---
@@ -75,9 +75,8 @@
 <img src="https://github.com/user-attachments/assets/ed7e5eba-5904-41b3-9d54-67a5a913e5ad"> 
 
 ---
-
-<a name="detalle-de-historias-de-usuario---integrante-b"></a>
-### Detalle de Historias de Usuario - Integrante B
+<a name="detalle-de-historias-de-usuario---stefany morales"></a>
+### Detalle de Historias de Usuario - Stefany Morales
 
 | Elemento | Descripción |
 | :--- | :--- |
