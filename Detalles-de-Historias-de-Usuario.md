@@ -1,6 +1,6 @@
 ### Índice de Documentación
 * [Detalle de Historias de Usuario - Yeremy Vega](#detalle-de-historias-de-usuario---yeremy-vega)
-* [Detalle de Historias de Usuario - Stefany Morales](#detalle-de-historias-de-usuario---stefany morales)
+* [Detalle de Historias de Usuario - Stefany Morales](#detalle-de-historias-de-usuario---stefany-morales)
 * [Detalle de Historias de Usuario - Integrante B](#detalle-de-historias-de-usuario---integrante-b)
 * [Detalle de Historias de Usuario - Integrante C](#detalle-de-historias-de-usuario---integrante-c)
 ---
