@@ -88,17 +88,65 @@
 
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU08** | **<<NOMBRE_HU>>** |
-| **Resumen** | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. |
-| **Criterios de aceptación** | - <<CRITERIO_1>> <br> - <<CRITERIO_2>> <br> - <<CRITERIO_3>> |
+| **HU08** | **Apertura de Historia Clínica** |
+| **Resumen** | Como Veterinario, quiero crear una historia clínica para cada mascota, para centralizar toda su información médica en un solo lugar. |
+| **Criterios de aceptación** | 1. Se debe validar que la mascota (Pet) exista previamente. <br> 2. El sistema debe impedir crear una segunda historia clínica para una misma mascota. <br> 3. La historia debe generarse con un ID único. <br> 4. Debe permitir la asociación inicial con la mascota. |
 
 ---
 
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU09** | **<<NOMBRE_HU>>** |
-| **Resumen** | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. |
-| **Criterios de aceptación** | - <<CRITERIO_1>> <br> - <<CRITERIO_2>> <br> - <<CRITERIO_3>> |
+| **HU09** | **Registro de Eventos Médicos** |
+| **Resumen** | Como Veterinario, quiero agregar consultas y diagnósticos a la historia clínica, para llevar un seguimiento detallado de la evolución de salud. |
+| **Criterios de aceptación** | 1. Se debe ingresar fecha y descripción del evento. <br> 2. El sistema debe rechazar fechas futuras. <br> 3. El evento debe quedar vinculado a una historia clínica válida. <br> 4. La descripción del diagnóstico es obligatoria. |
+
+---
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **HU10** | **Control de Vacunación Aplicada** |
+| **Resumen** | Como Veterinario, quiero registrar cada aplicación de vacuna realizada, para asegurar que la mascota cumpla con su esquema preventivo. |
+| **Criterios de aceptación** | 1. Se debe seleccionar una mascota y una vacuna del catálogo. <br> 2. Se debe registrar la fecha de aplicación. <br> 3. El sistema debe validar que ambos IDs (Mascota y Vacuna) existan. <br> 4. Al guardar, el registro debe ser inalterable para el veterinario común. |
+
+---
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **HU11** | **Consulta de Historial Médico** |
+| **Resumen** | Como Veterinario, quiero visualizar todos los eventos y vacunas de una mascota, para tomar decisiones informadas durante una nueva consulta. |
+| **Criterios de aceptación** | 1. El sistema debe listar eventos y vacunas cronológicamente. <br> 2. Se debe poder filtrar por el ID de la mascota. <br> 3. La vista debe mostrar el diagnóstico de cada evento registrado. <br> 4. Si la mascota no tiene historial, el sistema debe mostrar un mensaje informativo. |
+
+---
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **HU12** | **Modificación de Eventos Médicos** |
+| **Resumen** | Como Veterinario, quiero editar la descripción de un evento médico previo, para corregir errores en el diagnóstico o añadir observaciones. |
+| **Criterios de aceptación** | 1. El usuario debe poder modificar solo el campo de descripción/diagnóstico. <br> 2. El sistema debe validar que el evento a modificar exista. <br> 3. Se debe mantener la fecha original del evento a menos que se solicite cambio explícito. <br> 4. Al guardar, los cambios deben reflejarse inmediatamente. |
+
+---
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **HU13** | **Eliminación de Registros Erróneos** |
+| **Resumen** | Como Administrador, quiero poder eliminar registros de vacunación o eventos creados por error, para mantener la integridad de los datos. |
+| **Criterios de aceptación** | 1. Solo usuarios con rol Administrador pueden realizar esta acción. <br> 2. El sistema debe pedir confirmación antes de borrar el registro. <br> 3. El borrado debe ser físico en la base de datos (o lógico según requerimiento). <br> 4. Si el registro no existe, debe lanzarse un error controlado (404 Not Found). |
+
+---
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **HU14** | **Visualización Detallada de Vacunas** |
+| **Resumen** | Como Veterinario, quiero consultar los detalles de una vacuna específica del catálogo, para conocer sus contraindicaciones o descripción. |
+| **Criterios de aceptación** | 1. El sistema debe mostrar el nombre y la descripción completa de la vacuna. <br> 2. La búsqueda se realiza mediante el ID o nombre de la vacuna. <br> 3. Si la vacuna no existe en el catálogo, se informa al usuario. <br> 4. Los campos deben ser de "Solo Lectura" para el veterinario. |
+
+---
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **HU15** | **Actualización de Historia Clínica** |
+| **Resumen** | Como Veterinario, quiero actualizar la información de una historia clínica existente, para asegurar que el vínculo con la mascota sea correcto. |
+| **Criterios de aceptación** | 1. El sistema debe permitir cambiar la mascota asociada en caso de error inicial. <br> 2. Se debe validar que la nueva mascota no tenga ya una historia clínica. <br> 3. Se debe registrar quién realizó la última actualización. <br> 4. El ID de la historia clínica debe permanecer invariable. |
 
 ---
 
