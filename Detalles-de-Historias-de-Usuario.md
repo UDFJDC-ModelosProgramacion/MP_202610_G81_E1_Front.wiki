@@ -109,6 +109,8 @@
 | **HU10** | **Control de Vacunación Aplicada** |
 | **Resumen** | Como Veterinario, quiero registrar cada aplicación de vacuna realizada, para asegurar que la mascota cumpla con su esquema preventivo. |
 | **Criterios de aceptación** | 1. Se debe seleccionar una mascota y una vacuna del catálogo. <br> 2. Se debe registrar la fecha de aplicación. <br> 3. El sistema debe validar que ambos IDs ('Mascota y Vacuna') existan. <br> 4. Al guardar, el registro debe ser inalterable para el veterinario común. |
+### Mockup
+<img width="800" height="500" alt="Captura de pantalla 2026-04-27 204340" src="https://github.com/user-attachments/assets/9a94fb8d-75f4-4dc7-848f-c8b017619064" />
 
 ---
 
@@ -117,6 +119,9 @@
 | **HU11** | **Consulta de Historial Médico** |
 | **Resumen** | Como Veterinario, quiero visualizar todos los eventos y vacunas de una mascota, para tomar decisiones informadas durante una nueva consulta. |
 | **Criterios de aceptación** | 1. El sistema debe listar eventos y vacunas cronológicamente. <br> 2. Se debe poder filtrar por el ID de la mascota. <br> 3. La vista debe mostrar el diagnóstico de cada evento registrado. <br> 4. Si la mascota no tiene historial, el sistema debe mostrar un mensaje informativo. |
+### Mockup
+<img width="800" height="500" alt="Captura de pantalla 2026-04-27 205142" src="https://github.com/user-attachments/assets/33ab56d1-be0b-4d71-a291-0cf1f154663d" />
+
 
 ---
 
@@ -141,6 +146,9 @@
 | **HU14** | **Visualización Detallada de Vacunas** |
 | **Resumen** | Como Veterinario, quiero consultar los detalles de una vacuna específica del catálogo, para conocer sus contraindicaciones o descripción. |
 | **Criterios de aceptación** | 1. El sistema debe mostrar el nombre y la descripción completa de la vacuna. <br> 2. La búsqueda se realiza mediante el ID o nombre de la vacuna. <br> 3. Si la vacuna no existe en el catálogo, se informa al usuario. <br> 4. Los campos deben ser de "Solo Lectura" para el veterinario. |
+### Mockup
+<img width="800" height="500" alt="Captura de pantalla 2026-04-27 204350" src="https://github.com/user-attachments/assets/244f4148-8559-4df9-8f69-bcd880a7459b" />
+
 
 ---
 
