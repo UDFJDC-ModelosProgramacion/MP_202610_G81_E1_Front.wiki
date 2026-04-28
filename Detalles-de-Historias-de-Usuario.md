@@ -93,6 +93,9 @@
 | **HU08** | **Apertura de Historia Clínica** |
 | **Resumen** | Como Veterinario, quiero crear una historia clínica para cada mascota, para centralizar toda su información médica en un solo lugar. |
 | **Criterios de aceptación** | 1. Se debe validar que la mascota ('Pet') exista previamente. <br> 2. El sistema debe impedir crear una segunda historia clínica para una misma mascota. <br> 3. La historia debe generarse con un ID único. <br> 4. Debe permitir la asociación inicial con la mascota. |
+### Mockup
+<img width="800" height="500" alt="Captura de pantalla 2026-04-27 213818" src="https://github.com/user-attachments/assets/3a27ec1b-f7ac-4aa5-8132-28b974557efe" />
+
 
 ---
 
@@ -101,6 +104,9 @@
 | **HU09** | **Registro de Eventos Médicos** |
 | **Resumen** | Como Veterinario, quiero agregar consultas y diagnósticos a la historia clínica, para llevar un seguimiento detallado de la evolución de salud. |
 | **Criterios de aceptación** | 1. Se debe ingresar fecha y descripción del evento. <br> 2. El sistema debe rechazar fechas futuras. <br> 3. El evento debe quedar vinculado a una historia clínica válida. <br> 4. La descripción del diagnóstico es obligatoria. |
+### Mockup
+<img width="800" height="500" alt="Captura de pantalla 2026-04-27 213826" src="https://github.com/user-attachments/assets/c3b054ca-eff7-4ba5-a0f7-2deff9658897" />
+
 
 ---
 
@@ -130,6 +136,9 @@
 | **HU12** | **Modificación de Eventos Médicos** |
 | **Resumen** | Como Veterinario, quiero editar la descripción de un evento médico previo, para corregir errores en el diagnóstico o añadir observaciones. |
 | **Criterios de aceptación** | 1. El usuario debe poder modificar solo el campo de descripción/diagnóstico. <br> 2. El sistema debe validar que el evento a modificar exista. <br> 3. Se debe mantener la fecha original del evento a menos que se solicite cambio explícito. <br> 4. Al guardar, los cambios deben reflejarse inmediatamente. |
+### Mockup
+<img width="800" height="500" alt="Captura de pantalla 2026-04-27 213832" src="https://github.com/user-attachments/assets/d6a73d84-3e4d-478b-9290-6ac3c6247954" />
+
 
 ---
 
@@ -138,6 +147,9 @@
 | **HU13** | **Eliminación de Registros Erróneos** |
 | **Resumen** | Como Administrador, quiero poder eliminar registros de vacunación o eventos creados por error, para mantener la integridad de los datos. |
 | **Criterios de aceptación** | 1. Solo usuarios con rol Administrador pueden realizar esta acción. <br> 2. El sistema debe pedir confirmación antes de borrar el registro. <br> 3. El borrado debe ser físico en la base de datos (o lógico según requerimiento). <br> 4. Si el registro no existe, debe lanzarse un error controlado ('404 Not Found'). |
+### Mockup
+<img width="800" height="500" alt="Captura de pantalla 2026-04-27 213842" src="https://github.com/user-attachments/assets/62a67ddf-db5b-4d6c-9073-5a2205d68441" />
+
 
 ---
 
