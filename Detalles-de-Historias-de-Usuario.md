@@ -84,7 +84,7 @@
 | **Resumen** | Como Administrador, quiero registrar y actualizar vacunas en el sistema, para mantener un catálogo disponible para los veterinarios. |
 | **Criterios de aceptación** | 1. El sistema debe permitir ingresar nombre y descripción de la vacuna. <br> 2. No se deben permitir nombres de vacunas duplicados. <br> 3. El sistema debe permitir la edición de una vacuna existente. <br> 4. El nombre de la vacuna es obligatorio. |
 ### Mockup
-<img src="<img width="1919" height="1075" alt="Captura de pantalla 2026-04-27 204325" src="https://github.com/user-attachments/assets/c1d13eb7-250f-4c3a-bf2c-1da8106756d3" />" width="800"> 
+<img width="800" height="500" alt="Captura de pantalla 2026-04-27 204325" src="https://github.com/user-attachments/assets/e4ae1b1c-56f0-4939-a11c-8396e83d43b0" />
 
 ---
 
