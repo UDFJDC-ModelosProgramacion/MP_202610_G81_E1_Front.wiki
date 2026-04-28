@@ -169,6 +169,8 @@
 | **HU15** | **Actualización de Historia Clínica** |
 | **Resumen** | Como Veterinario, quiero actualizar la información de una historia clínica existente, para asegurar que el vínculo con la mascota sea correcto. |
 | **Criterios de aceptación** | 1. El sistema debe permitir cambiar la mascota asociada en caso de error inicial. <br> 2. Se debe validar que la nueva mascota no tenga ya una historia clínica. <br> 3. Se debe registrar quién realizó la última actualización. <br> 4. El ID de la historia clínica debe permanecer invariable. |
+### Mockup
+<img width="800" height="500" alt="Captura de pantalla 2026-04-27 213842" src="https://github.com/user-attachments/assets/62a67ddf-db5b-4d6c-9073-5a2205d68441" />
 
 ---
 
