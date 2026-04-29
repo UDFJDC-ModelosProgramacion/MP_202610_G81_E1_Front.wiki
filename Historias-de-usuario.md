@@ -19,12 +19,11 @@
 | **HU15** | Actualización de Historia Clínica | Como Veterinario, quiero actualizar la información de una historia clínica existente, para asegurar que el vínculo con la mascota y sus datos básicos sean correctos. | Stefany Daniela Morales Marquez | Yeremy Vega |
 | **HU16** | Ver Notificación | Como  usuario quiero ver todas las notificaciones recibidas para estar al tanto de las novedades. | Raul Andres Diaz Losada | Otro integrante |
 | **HU17** | Marcar Notificación como Leída| Como usuario, quiero marcar una notificación como leída para mantener mi bandeja organizada. | Raul Andres Diaz Losada | Otro integrante |
-| **HU18** | Eliminar notificación | Como usuario, quiero eliminar notificaciones que ya no me interesan para mantener limpia mi bandeja. | Raul Andres Diaz Losada | Otro integrante |
+| **HU18** | Eliminar Notificación | Como usuario, quiero eliminar notificaciones que ya no me interesan para mantener limpia mi bandeja. | Raul Andres Diaz Losada | Otro integrante |
 | **HU19** | Enviar Mensaje | Como usuario, quiero enviar un mensaje a otro usuario para comunicarme dentro de la plataforma. | Raul Andres Diaz Losada | Otro integrante |
-| **HU20** | Crear reseña | Como adoptante, quiero dejar una reseña sobre el proceso de adopción para compartir mi experiencia con otros usuarios. | Raul Andres Diaz Losada | Otro integrante |
-| **HU21** | Ver reseñas | Como usuario, quiero consultar las reseñas de un refugio o veterinario para tomar decisiones informadas. | Raul Andres Diaz Losada | Otro integrante |
-| **HU22** | Eliminar reseña | Como administrador, quiero eliminar reseñas inapropiadas para mantener la calidad del contenido en la plataforma. | Raul Andres Diaz Losada | Otro integrante |
-| **HU23** | Eliminar reseña | Como administrador, quiero eliminar reseñas inapropiadas para mantener la calidad del contenido en la plataforma. | Raul Andres Diaz Losada | Otro integrante |
-| **HU24** | Registrar evento de refugio | Como administrador, quiero registrar nuevos eventos organizados por un refugio para informar a los usuarios sobre actividades disponibles. | Raul Andres Diaz Losada | Otro integrante |
-| **HU25** | <<NOMBRE_HU_D3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante D | Otro integrante |
+| **HU20** | Crear Reseña | Como adoptante, quiero dejar una reseña sobre el proceso de adopción para compartir mi experiencia con otros usuarios. | Raul Andres Diaz Losada | Otro integrante |
+| **HU21** | Ver Reseñas | Como usuario, quiero consultar las reseñas de un refugio o veterinario para tomar decisiones informadas. | Raul Andres Diaz Losada | Otro integrante |
+| **HU22** | Eliminar Reseña | Como administrador, quiero eliminar reseñas inapropiadas para mantener la calidad del contenido en la plataforma. | Raul Andres Diaz Losada | Otro integrante |
+| **HU23** | Registrar Evento de Refugio | Como administrador, quiero registrar nuevos eventos organizados por un refugio para informar a los usuarios sobre actividades disponibles. | Raul Andres Diaz Losada | Otro integrante |
+| **HU24** | <<NOMBRE_HU_D3>> | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. | Integrante D | Otro integrante |
 
