@@ -13,7 +13,7 @@
 | :--- | :--- |
 | **Nombre** | **Visualizar catálogo de mascotas** |
 | **Resumen** | Como adoptante quiero ver un listado de mascotas con estado AVAILABLE para elegir una para adoptar. |
-| **Criterios de aceptación** | 1. El sistema debe listar únicamente las mascotas cuyo `PetStatus` sea `AVAILABLE`. <br> 2. Cada tarjeta de mascota debe incluir nombre, especie, edad y el nombre del refugio (`Shelter`) que la custodia. <br> 3. Se debe incluir un buscador o filtro por especie para facilitar la navegación. |
+| **Criterios de aceptación** | 1. El sistema debe listar únicamente las mascotas cuyo `PetStatus` sea `AVAILABLE`. <br> 2. Cada tarjeta de mascota debe incluir nombre, especie, edad y el nombre del refugio (`Shelter`) que la custodia. |
 ### Mockup
 <img src="https://github.com/user-attachments/assets/1a7b9722-5828-4770-9588-4a90aa74ced3" width="800"> 
 
