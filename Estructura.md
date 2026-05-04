@@ -669,8 +669,8 @@ Antes de empezar a codificar cualquier Historia de Usuario, es **muy recomendabl
 - Flujo de navegacion (como se mueve el usuario)
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/eb6fc0f6-985c-41ca-a0a3-a000f02c3043" width="500"/>
-  <img src="https://github.com/user-attachments/assets/49f25d79-a03a-4d7a-9c7c-0450675dcb47" width="500"/>
+  <img src="https://github.com/user-attachments/assets/eb6fc0f6-985c-41ca-a0a3-a000f02c3043" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/49f25d79-a03a-4d7a-9c7c-0450675dcb47" width="1000"/>
 </p>
 
 ---
