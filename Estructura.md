@@ -23,7 +23,7 @@ Esta es la documentacion tecnica completa del proyecto frontend para el sistema 
 
 ## Descripcion del Proyecto
 
-El **Pet Adoption System Frontend** es una aplicacion web de una sola pagina (arquitectura SPA). El proyecto fue construido como parte del curso de Modelos de Procesos de Software, siguiendo las directrices del ciclo 1 y preparandose para el ciclo 2.
+El **Pet Adoption System Frontend** es una aplicacion web de una sola pagina (arquitectura SPA) siguiendo las directrices del ciclo 1 y preparandose para el ciclo 2.
 
 La aplicacion consume datos de un API RESTful construido en Spring Boot (Backend) y presenta la informacion de manera organizada, permitiendo filtrar mascotas por especie y tamano, visualizar detalles y navegar por diferentes modulos correspondientes a las Historias de Usuario (HU).
 
