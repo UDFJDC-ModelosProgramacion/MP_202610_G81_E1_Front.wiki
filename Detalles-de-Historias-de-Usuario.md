@@ -211,6 +211,7 @@
 | **Resumen** | Como usuario quiero registrarme como adoptante para poder solicitar la adopción de mascotas disponibles. |
 | **Criterios de aceptación** | 1. El formulario debe capturar los datos del usuario base (nombre, correo, teléfono, contraseña) más los datos del hogar específicos del adoptante: tipo de vivienda (`housingType`), si tiene hijos (`hasChildren`) y si tiene otras mascotas (`hasOtherPets`). Los tres campos del hogar son obligatorios. <br> 2. El sistema debe rechazar el registro si el correo electrónico ya existe en la base de datos, mostrando un mensaje de error al usuario. <br> 3. El sistema debe validar que el correo tenga formato válido y que el teléfono contenga únicamente dígitos numéricos antes de persistir el `AdopterEntity` vía `POST /adopters`. |
 ### Mockup
+
 ---
 <a name="hu25"></a>
 
@@ -220,4 +221,72 @@
 | **Resumen** | Como adoptante quiero actualizar mis datos personales e información del hogar para mantener mi perfil vigente. |
 | **Criterios de aceptación** | 1. El formulario de edición debe precargarse con los datos actuales del adoptante. Al guardar, el sistema ejecuta `PUT /adopters/{id}` y valida que los campos obligatorios no queden vacíos: nombre, correo, teléfono, contraseña, `housingType`, `hasChildren` y `hasOtherPets`. <br> 2. Si se intenta cambiar el correo a uno que ya pertenece a otro usuario en la base de datos, el sistema debe rechazar la operación con un mensaje de error explicativo. <br> 3. El sistema debe mostrar una confirmación al usuario tras la actualización exitosa y los cambios deben reflejarse de inmediato en la vista del perfil. |
 ### Mockup
+
+---
+<a name="hu26"></a>
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Nombre** | **Eliminación de cuenta de adoptante** |
+| **Resumen** | Como administrador quiero eliminar la cuenta de un adoptante sin adopciones ni solicitudes activas para mantener la base de datos depurada. |
+| **Criterios de aceptación** | 1. Solo los usuarios con rol Administrador pueden acceder a esta acción, que ejecuta `DELETE /adopters/{id}`. <br> 2. El sistema debe bloquear la eliminación si el adoptante tiene cualquier registro de adopciones (`adoptions`) o solicitudes de adopción (`adoptionRequests`) asociados, independientemente de su estado, mostrando un mensaje de error al administrador. <br> 3. El sistema debe mostrar un diálogo de confirmación antes de ejecutar la eliminación, indicando el nombre del adoptante que se eliminará. |
+### Mockup
+
+---
+
+<a name="hu27"></a>
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Nombre** | **Crear solicitud de adopción** |
+| **Resumen** | Como adoptante quiero enviar una solicitud de adopción para una mascota disponible para iniciar el proceso formal. |
+| **Criterios de aceptación** | 1. El sistema solo debe permitir crear solicitudes vía `POST /adoption-requests` para mascotas cuyo `PetStatus` sea exactamente `AVAILABLE`; cualquier otro estado (`RESERVED`, `IN_TRIAL`, `ADOPTED`, `MEDICAL_TREATMENT`) debe resultar en un error informativo para el usuario. <br> 2. El sistema debe impedir que un mismo adoptante tenga más de una solicitud en estado `PENDING` para la misma mascota; si ya existe una, debe mostrar un mensaje de error. <br> 3. Tras crear la solicitud exitosamente, el sistema debe confirmar al adoptante que su solicitud fue registrada con estado `PENDING` y la fecha actual como `requestDate`, generada automáticamente por el backend. |
+### Mockup
+---
+
+<a name="hu28"></a>
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Nombre** | **Registrar adopción formal** |
+| **Resumen** | Como administrador quiero registrar una adopción formal con su fecha para dejar constancia oficial del proceso completado. |
+| **Criterios de aceptación** | 1. El formulario debe exigir la `adoptionDate` de forma obligatoria al crear el registro vía `POST /adoptions`; el sistema debe rechazar la creación si este campo está vacío o nulo. <br> 2. Una vez registrada la adopción, la `adoptionDate` queda inmutable: cualquier intento de modificarla en un `PUT /adoptions/{id}` debe ser rechazado por el sistema con un mensaje de error. <br> 3. El formulario debe permitir vincular la adopción con un adoptante (`adopterId`) y una mascota (`petId`); tras guardar, el sistema debe mostrar el ID de la adopción generada. |
+### Mockup
+
+---
+
+<a name="hu29"></a>
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Nombre** | **Eliminar adopción sin seguimientos** |
+| **Resumen** | Como administrador quiero eliminar un registro de adopción que no tenga seguimientos asociados para corregir errores en el sistema. |
+| **Criterios de aceptación** | 1. Solo el administrador puede ejecutar la eliminación vía `DELETE /adoptions/{id}`. <br> 2. El sistema debe bloquear la eliminación si la adopción tiene registros de seguimiento (`followUps`) asociados, mostrando el mensaje: "Cannot delete adoption: It has follow-ups associated". <br> 3. El sistema debe pedir confirmación explícita antes de proceder con la eliminación, mostrando el ID y la fecha de la adopción a borrar. |
+
+### Mockup
+
+---
+
+<a name="hu30"></a>
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Nombre** | **Actualizar resultado de convivencia de prueba** |
+| **Resumen** | Como administrador quiero actualizar el resultado de una convivencia de prueba para registrar si fue exitosa, fallida o cancelada. |
+| **Criterios de aceptación** | 1. El administrador puede actualizar el resultado de la convivencia vía `PUT /trial-cohabitations/{id}`, pero el sistema solo permite la transición de resultado si el estado actual es `EN_PROCESO`; intentar cambiar desde `EXITOSA`, `FALLIDA` o `CANCELADA` a cualquier otro valor debe resultar en error. <br> 2. Las fechas `startDate` y `endDate` pueden actualizarse en la misma operación, pero deben seguir cumpliendo la regla de que `endDate` sea posterior a `startDate`; el sistema valida esto antes de guardar. <br> 3. Los cambios se persisten de forma parcial (merge): si un campo viene nulo en el request, el sistema conserva el valor existente en la base de datos. |
+
+### Mockup
+
+---
+
+<a name="hu31"></a>
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Nombre** | **Cancelar convivencia de prueba no activa** |
+| **Resumen** | Como administrador quiero eliminar un registro de convivencia de prueba que no esté en curso para corregir errores en el sistema. |
+| **Criterios de aceptación** | 1. Solo el administrador puede ejecutar la eliminación vía `DELETE /trial-cohabitations/{id}`. <br> 2. El sistema debe bloquear la eliminación si la fecha actual se encuentra entre `startDate` y `endDate` (convivencia actualmente en curso), mostrando el mensaje: "Cannot delete trial cohabitation: It is currently in progress". <br> 3. Antes de eliminar, el sistema debe mostrar un diálogo de confirmación con las fechas de inicio y fin y el resultado actual de la convivencia para evitar borrados accidentales. |
+
+### Mockup
+
 ---
