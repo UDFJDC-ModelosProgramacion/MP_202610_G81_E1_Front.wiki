@@ -2,7 +2,7 @@
 * [Detalle de Historias de Usuario - Yeremy Vega](#detalle-de-historias-de-usuario---yeremy-vega)
 * [Detalle de Historias de Usuario - Stefany Morales](#detalle-de-historias-de-usuario---stefany-morales)
 * [Detalle de Historias de Usuario - Integrante B](#detalle-de-historias-de-usuario---integrante-b)
-* [Detalle de Historias de Usuario - Integrante C](#detalle-de-historias-de-usuario---integrante-c)
+* [Detalle de Historias de Usuario - Juan Rincon](#detalle-de-historias-de-usuario---juan-rincon)
 ---
 
 <a name="detalle-de-historias-de-usuario---yeremy-vega"></a>
@@ -201,27 +201,23 @@
 
 ---
 
-<a name="detalle-de-historias-de-usuario---integrante-d"></a>
-### Detalle de Historias de Usuario - Integrante D
+### Detalle de Historias de Usuario - Juan Rincon
+
+<a name="hu24"></a>
 
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU13** | **<<NOMBRE_HU>>** |
-| **Resumen** | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. |
-| **Criterios de aceptación** | * <<REQUISITO>> <br> * <<REQUISITO>> <br> * <<REQUISITO>> |
-
+| **Nombre** | **Registro de adoptante** |
+| **Resumen** | Como usuario quiero registrarme como adoptante para poder solicitar la adopción de mascotas disponibles. |
+| **Criterios de aceptación** | 1. El formulario debe capturar los datos del usuario base (nombre, correo, teléfono, contraseña) más los datos del hogar específicos del adoptante: tipo de vivienda (`housingType`), si tiene hijos (`hasChildren`) y si tiene otras mascotas (`hasOtherPets`). Los tres campos del hogar son obligatorios. <br> 2. El sistema debe rechazar el registro si el correo electrónico ya existe en la base de datos, mostrando un mensaje de error al usuario. <br> 3. El sistema debe validar que el correo tenga formato válido y que el teléfono contenga únicamente dígitos numéricos antes de persistir el `AdopterEntity` vía `POST /adopters`. |
+### Mockup
 ---
+<a name="hu25"></a>
 
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU14** | **<<NOMBRE_HU>>** |
-| **Resumen** | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. |
-| **Criterios de aceptación** | * <<REQUISITO>> <br> * <<REQUISITO>> <br> * <<REQUISITO>> |
-
+| **Nombre** | **Actualización de perfil de adoptante** |
+| **Resumen** | Como adoptante quiero actualizar mis datos personales e información del hogar para mantener mi perfil vigente. |
+| **Criterios de aceptación** | 1. El formulario de edición debe precargarse con los datos actuales del adoptante. Al guardar, el sistema ejecuta `PUT /adopters/{id}` y valida que los campos obligatorios no queden vacíos: nombre, correo, teléfono, contraseña, `housingType`, `hasChildren` y `hasOtherPets`. <br> 2. Si se intenta cambiar el correo a uno que ya pertenece a otro usuario en la base de datos, el sistema debe rechazar la operación con un mensaje de error explicativo. <br> 3. El sistema debe mostrar una confirmación al usuario tras la actualización exitosa y los cambios deben reflejarse de inmediato en la vista del perfil. |
+### Mockup
 ---
-
-| Elemento | Descripción |
-| :--- | :--- |
-| **HU15** | **<<NOMBRE_HU>>** |
-| **Resumen** | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. |
-| **Criterios de aceptación** | * <<REQUISITO>> <br> * <<REQUISITO>> <br> * <<REQUISITO>> |
