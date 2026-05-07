@@ -25,14 +25,14 @@
 | **HU21** | Ver Reseñas | Como usuario, quiero consultar las reseñas de un refugio o veterinario para tomar decisiones informadas. | Raul Andres Diaz Losada | Otro integrante |
 | **HU22** | Eliminar Reseña | Como administrador, quiero eliminar reseñas inapropiadas para mantener la calidad del contenido en la plataforma. | Raul Andres Diaz Losada | Otro integrante |
 | **HU23** | Registrar Evento de Refugio | Como administrador, quiero registrar nuevos eventos organizados por un refugio para informar a los usuarios sobre actividades disponibles. | Raul Andres Diaz Losada | Otro integrante |
-| **HU24** | Registro de adoptante | Como usuario quiero registrarme como adoptante para poder solicitar la adopción de mascotas disponibles. | Integrante D | Otro integrante |
-| **HU25** | Actualización de perfil de adoptante | Como adoptante quiero actualizar mis datos personales e información del hogar para mantener mi perfil vigente. | Integrante D | Otro integrante |
-| **HU26** | Eliminación de cuenta de adoptante | Como administrador quiero eliminar la cuenta de un adoptante sin adopciones ni solicitudes activas para mantener la base de datos depurada. | Integrante D | Otro integrante |
-| **HU27** | Crear solicitud de adopción | Como adoptante quiero enviar una solicitud de adopción para una mascota disponible para iniciar el proceso formal. | Integrante D | Otro integrante |
-| **HU28** | Registrar adopción formal | Como administrador quiero registrar una adopción formal con su fecha para dejar constancia oficial del proceso completado. | Integrante D | Otro integrante |
-| **HU29** | Eliminar adopción sin seguimientos | Como administrador quiero eliminar un registro de adopción que no tenga seguimientos asociados para corregir errores en el sistema. | Integrante D | Otro integrante |
-| **HU30** | Actualizar resultado de convivencia de prueba | Como administrador quiero actualizar el resultado de una convivencia de prueba para registrar si fue exitosa, fallida o cancelada. | Integrante D | Otro integrante |
-| **HU31** | Cancelar convivencia de prueba no activa | Como administrador quiero eliminar un registro de convivencia de prueba que no esté en curso para corregir errores en el sistema. | Integrante D | Otro integrante |
+| **HU24** | Registro de adoptante | Como usuario quiero registrarme como adoptante para poder solicitar la adopción de mascotas disponibles. | Juan Rincon | Otro integrante |
+| **HU25** | Actualización de perfil de adoptante | Como adoptante quiero actualizar mis datos personales e información del hogar para mantener mi perfil vigente. | Juan Rincon | Otro integrante |
+| **HU26** | Eliminación de cuenta de adoptante | Como administrador quiero eliminar la cuenta de un adoptante sin adopciones ni solicitudes activas para mantener la base de datos depurada. | Juan Rincon | Otro integrante |
+| **HU27** | Crear solicitud de adopción | Como adoptante quiero enviar una solicitud de adopción para una mascota disponible para iniciar el proceso formal. | Juan Rincon | Otro integrante |
+| **HU28** | Registrar adopción formal | Como administrador quiero registrar una adopción formal con su fecha para dejar constancia oficial del proceso completado. | Juan Rincon | Otro integrante |
+| **HU29** | Eliminar adopción sin seguimientos | Como administrador quiero eliminar un registro de adopción que no tenga seguimientos asociados para corregir errores en el sistema. | Juan Rincon | Otro integrante |
+| **HU30** | Actualizar resultado de convivencia de prueba | Como administrador quiero actualizar el resultado de una convivencia de prueba para registrar si fue exitosa, fallida o cancelada. | Juan Rincon | Otro integrante |
+| **HU31** | Cancelar convivencia de prueba no activa | Como administrador quiero eliminar un registro de convivencia de prueba que no esté en curso para corregir errores en el sistema. | Juan Rincon | Otro integrante |
 
 
 
