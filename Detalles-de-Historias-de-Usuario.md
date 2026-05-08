@@ -175,7 +175,7 @@
 ---
 
 <a name="detalle-de-historias-de-usuario---integrante-Raul Diaz"></a>
-### Detalle de Historias de Usuario - Integrante Raula Diaz
+### Detalle de Historias de Usuario - Raul Diaz
 
 | Elemento | Descripción |
 | :--- | :--- |
