@@ -1,7 +1,7 @@
 ### Índice de Documentación
 * [Detalle de Historias de Usuario - Yeremy Vega](#detalle-de-historias-de-usuario---yeremy-vega)
 * [Detalle de Historias de Usuario - Stefany Morales](#detalle-de-historias-de-usuario---stefany-morales)
-* [Detalle de Historias de Usuario - Integrante B](#detalle-de-historias-de-usuario---Raul Diaz)
+* [Detalle de Historias de Usuario - Raul Diaz](#detalle-de-historias-de-usuario---Raul Diaz)
 * [Detalle de Historias de Usuario - Juan Rincon](#detalle-de-historias-de-usuario---juan-rincon)
 ---
 
