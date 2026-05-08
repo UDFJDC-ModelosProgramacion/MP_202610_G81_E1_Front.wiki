@@ -1,7 +1,7 @@
 ### Índice de Documentación
 * [Detalle de Historias de Usuario - Yeremy Vega](#detalle-de-historias-de-usuario---yeremy-vega)
 * [Detalle de Historias de Usuario - Stefany Morales](#detalle-de-historias-de-usuario---stefany-morales)
-* [Detalle de Historias de Usuario - Integrante B](#detalle-de-historias-de-usuario---integrante-b)
+* [Detalle de Historias de Usuario - Integrante B](#detalle-de-historias-de-usuario---Raul Diaz)
 * [Detalle de Historias de Usuario - Juan Rincon](#detalle-de-historias-de-usuario---juan-rincon)
 ---
 
@@ -174,14 +174,14 @@
 
 ---
 
-<a name="detalle-de-historias-de-usuario---integrante-c"></a>
-### Detalle de Historias de Usuario - Integrante C
+<a name="detalle-de-historias-de-usuario---integrante-Raul Diaz"></a>
+### Detalle de Historias de Usuario - Integrante Raula Diaz
 
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU10** | **<<NOMBRE_HU>>** |
-| **Resumen** | Como <<ACTOR>> quiero <<ACCION>> para <<RESULTADO>>. |
-| **Criterios de aceptación** | x <<CRITERIO_A>> <br> x <<CRITERIO_B>> <br> x <<CRITERIO_C>> |
+| **HU10** | **Ver Notificación** |
+| **Resumen** | Como usuario quiero ver todas las notificaciones recibidas para estar al tanto de las novedades. |
+| **Criterios de aceptación** | 1. El sistema debe listar todas las notificaciones recibidas por el usuario autenticado mediante ('GET /notifications'). <br> 2. Cada notificación debe mostrar su mensaje, fecha y estado de lectura. <br> 3. Si el usuario no tiene notificaciones, se debe retornar una lista vacía sin error. |
 
 ---
 
