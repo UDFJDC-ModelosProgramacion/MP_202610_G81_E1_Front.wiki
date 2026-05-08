@@ -179,9 +179,9 @@
 
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU10** | **Ver Notificación** |
+| **Nombre** | **Ver Notificación** |
 | **Resumen** | Como usuario quiero ver todas las notificaciones recibidas para estar al tanto de las novedades. |
-| **Criterios de aceptación** | 1. El sistema debe listar todas las notificaciones recibidas por el usuario autenticado mediante ('GET /notifications'). <br> 2. Cada notificación debe mostrar su mensaje, fecha y estado de lectura. <br> 3. Si el usuario no tiene notificaciones, se debe retornar una lista vacía sin error. |
+| **Criterios de aceptación** | 1. El sistema debe listar todas las notificaciones recibidas por el usuario autenticado mediante (`GET /notifications`). <br> 2. Cada notificación debe mostrar su mensaje, fecha y estado de lectura. <br> 3. Si el usuario no tiene notificaciones, se debe retornar una lista vacía sin error. |
 
 ---
 
