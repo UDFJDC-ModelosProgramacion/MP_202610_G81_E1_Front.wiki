@@ -166,7 +166,7 @@
 
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU16** | **Actualización de Historia Clínica** |
+| **HU15** | **Actualización de Historia Clínica** |
 | **Resumen** | Como Veterinario, quiero actualizar la información de una historia clínica existente, para asegurar que el vínculo con la mascota sea correcto. |
 | **Criterios de aceptación** | 1. El sistema debe permitir cambiar la mascota asociada en caso de error inicial. <br> 2. Se debe validar que la nueva mascota no tenga ya una historia clínica. <br> 3. Se debe registrar quién realizó la última actualización. <br> 4. El ID de la historia clínica debe permanecer invariable. |
 ### Mockup
@@ -179,7 +179,7 @@
 
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU17** | **Ver Notificación** |
+| **HU16** | **Ver Notificación** |
 | **Resumen** | Como usuario quiero ver todas las notificaciones recibidas para estar al tanto de las novedades. |
 | **Criterios de aceptación** | 1. El sistema debe listar todas las notificaciones recibidas por el usuario autenticado mediante (`GET /notifications`). <br> 2. Cada notificación debe mostrar su mensaje, fecha y estado de lectura. <br> 3. Si el usuario no tiene notificaciones, se debe retornar una lista vacía sin error. |
 
@@ -187,7 +187,7 @@
 
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU18** | **Marcar Notificacion como Leida** |
+| **HU17** | **Marcar Notificacion como Leida** |
 | **Resumen** | Como usuario, quiero marcar una notificación como leída para mantener mi bandeja organizada. |
 | **Criterios de aceptación** | 1. El sistema debe permitir marcar una notificación como leída mediante (`PUT /notifications/{id}`). <br> 2. Si la notificación no pertenece al usuario autenticado, el sistema debe retornar error 403. <br> 3. El estado de la notificación debe actualizarse de inmediato y reflejarse en la bandeja del usuario. |
 
@@ -195,7 +195,7 @@
 
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU19** | **Eliminar Notificacion** |
+| **HU18** | **Eliminar Notificacion** |
 | **Resumen** | Como usuario, quiero eliminar notificaciones que ya no me interesan para mantener limpia mi bandeja. |
 | **Criterios de aceptación** | 1. El sistema debe permitir eliminar una notificación mediante (`DELETE /notifications/{id}`). <br> 2. Solo el propietario de la notificación puede eliminarla; en caso contrario se retorna error 403. <br> 3. Una vez eliminada, la notificación no debe aparecer en futuras consultas del usuario. |
 
@@ -203,7 +203,7 @@
 
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU20** | **Enviar Mensaje** |
+| **HU19** | **Enviar Mensaje** |
 | **Resumen** | Como usuario, quiero enviar un mensaje a otro usuario para comunicarme dentro de la plataforma. |
 | **Criterios de aceptación** | 1. El sistema debe permitir crear un mensaje mediante (`POST /messages`), con destinatario y contenido obligatorios. <br> 2. El sistema debe rechazar el envío si el destinatario no existe, mostrando un mensaje de error al usuario. <br> 3. El mensaje debe quedar disponible para el destinatario de forma inmediata tras el envío exitoso. |
 
@@ -211,7 +211,7 @@
 
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU21** | **Crear Reseña** |
+| **HU20** | **Crear Reseña** |
 | **Resumen** | Como adoptante, quiero dejar una reseña sobre el proceso de adopción para compartir mi experiencia con otros usuarios. |
 | **Criterios de aceptación** | 1. El sistema debe permitir crear una reseña mediante (`POST /reviews`), con calificación y comentario obligatorios. <br> 2.Solo un usuario con rol adoptante puede crear reseñas; de lo contrario el sistema retorna error 403. <br> 3. La reseña debe asociarse automáticamente al adoptante autenticado y quedar visible para otros usuarios. |
 
@@ -219,21 +219,21 @@
 
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU22** | **Ver Reseñas** |
+| **HU21** | **Ver Reseñas** |
 | **Resumen** | Como usuario, quiero consultar las reseñas de un refugio o veterinario para tomar decisiones informadas. |
 | **Criterios de aceptación** | 1. El sistema debe listar las reseñas asociadas a una entidad mediante (`GET /reviews`) con filtros opcionales por entidad. <br> 2.Cada reseña debe mostrar el autor, calificación, comentario y fecha de creación. <br> 3. Si la entidad no tiene reseñas, el sistema retorna lista vacía sin error. |
 
 ---
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU23** | **Eliminar Reseñas** |
+| **HU22** | **Eliminar Reseñas** |
 | **Resumen** | Como administrador, quiero eliminar reseñas inapropiadas para mantener la calidad del contenido en la plataforma |
 | **Criterios de aceptación** | 1. El sistema debe permitir eliminar una reseña mediante (`DELETE /reviews/{id}`). <br> 2.Solo usuarios con rol administrador pueden eliminar reseñas; en caso contrario se retorna error 403. <br> 3. Una vez eliminada, la reseña no debe aparecer en ninguna consulta posterior de la plataforma. |
 
 ---
 | Elemento | Descripción |
 | :--- | :--- |
-| **HU24** | **Registrar Evento de Refugio** |
+| **HU23** | **Registrar Evento de Refugio** |
 | **Resumen** | Como administrador, quiero registrar nuevos eventos organizados por un refugio para informar a los usuarios sobre actividades disponibles. |
 | **Criterios de aceptación** | 1. El sistema debe permitir crear un evento mediante (`POST /shelter-events`), con nombre, fecha y refugio asociado como campos obligatorios. <br> 2.El sistema debe rechazar el registro si la fecha del evento es anterior a la fecha actual, mostrando un mensaje de error. <br> 3. El evento registrado debe quedar visible para todos los usuarios de la plataforma de forma inmediata. |
 
