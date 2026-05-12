@@ -64,7 +64,7 @@ La aplicacion consume datos de un API RESTful construido en Spring Boot (Backend
 
 ## Estructura del Proyecto
 
-¡Buenas noticias! Hemos organizado el proyecto siguiendo una arquitectura basada en **features**. Esto nos ayuda a que el código sea más escalable y que cada uno pueda trabajar en su parte de forma más independiente.
+El proyecto sigue una arquitectura modular basada en caracteristicas (feature-based), donde cada historia de usuario puede tener sus propios componentes, servicios y tipos.
 
 ### Vista General (Simplificada)
 
