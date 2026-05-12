@@ -264,7 +264,7 @@ export default App;
 
 ### Paso 6: Actualizar el LandingPage (Opcional pero Recomendado)
 
-Edita `src/pages/LandingPage.tsx` para que el modulo de tu HU aparezca como disponible. Cambia `active: false` a `active: true` y pon el `path` correcto.
+ESTA PAGINA ES TEMPORAL, va a servir para testear manualmente de manera ordenada y que nos califiquen de acuerdo a las historias de usuario. Edita `src/pages/LandingPage.tsx` para que el modulo de tu HU aparezca como disponible. Cambia `active: false` a `active: true` y pon el `path` correcto.
 
 ```typescript
 const modules = [
