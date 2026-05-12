@@ -163,7 +163,7 @@ export const getAdoptions = async (filters?: AdoptionFilters): Promise<AdoptionD
 
 ### Paso 3: Crear el Módulo (Feature)
 
-Aquí es donde ocurre la magia. Crea una carpeta dentro de `src/features/` para tu HU. Aquí pondrás los componentes específicos y la lógica de negocio de ese módulo.
+Crea una carpeta dentro de `src/features/` para tu HU. Aquí pondrás los componentes específicos y la lógica de negocio de ese módulo.
 
 **Carpeta sugerida:** `src/features/adoptions/components/`
 
