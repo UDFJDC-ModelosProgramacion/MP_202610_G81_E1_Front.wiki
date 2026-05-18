@@ -649,8 +649,6 @@ Antes de empezar a codificar cualquier Historia de Usuario, es **muy recomendabl
 - Componentes como tarjetas, modales, etc.
 - Flujo de navegacion (como se mueve el usuario)
 
-> **Nota:** Si tienes un mockup en Figma, puedes agregar una captura de pantalla en esta wiki para referencia del equipo.
-
 ---
 
 ## Pendientes
